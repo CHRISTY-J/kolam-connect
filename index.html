@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolam Connect - Unlocking Hidden Talent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>🎨 Kolam Connect</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#gallery">Browse Designs</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+                <li><a href="#for-artists">For Artists</a></li>
+                <li>
+                    <button class="wishlist-btn" id="wishlistBtn">
+                        ❤️ Wishlist <span class="wishlist-count" id="wishlistCount"></span>
+                    </button>
+                </li>
+                <li>
+                    <button class="btn btn-primary" id="bookNowBtn">Book Now</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <h2>Unlocking the Value of Hidden Talent</h2>
+            <p>A platform where homemakers and girls turn their traditional Kolam skills into a sustainable income.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="bookDesignBtn">Book a Design</button>
+                <button class="btn btn-outline" id="joinArtistBtn">Join as an Artist</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div id="mainContent">
+        <!-- Gallery Section -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <h2>Design Gallery</h2>
+                
+                <!-- Filter Buttons -->
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-category="All">All</button>
+                    <button class="filter-btn" data-category="Wedding Kolam">Wedding Kolam</button>
+                    <button class="filter-btn" data-category="Creative Rangoli">Creative Rangoli</button>
+                    <button class="filter-btn" data-category="Festival Special">3D Collections</button>
+                    <button class="filter-btn" data-category="Simple Daily">Pongal special</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid" id="galleryGrid"></div>
+
+                <!-- Load More Button -->
+                <div class="load-more-container">
+                    <button class="btn btn-outline" id="loadMoreBtn">Load More Designs</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Transparency -->
+        <section class="pricing-section">
+            <div class="container">
+                <div class="pricing-box">
+                    <h3>Transparent Pricing</h3>
+                    <p><strong>Design Booking Fee</strong> (Lock your date) + <strong>Artist Work Charges</strong> (Paid on-site)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Select a Design</h3>
+                        <p>Browse through our collection of beautiful Kolam designs</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Verified Local Artist</h3>
+                        <p>We assign a verified local homemaker artist to your design</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Kolam at Your Doorstep</h3>
+                        <p>Get a beautiful Kolam created at your location</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="impact-section">
+            <div class="container">
+                <blockquote>"We don't create jobs; we unlock the skills that already exist."</blockquote>
+                <p>Kolam Connect believes in honoring the centuries-old tradition of Kolam art while empowering the talented women and girls who create them. We bridge the gap between artisans and customers, ensuring fair value for their craft.</p>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <h2>Book a Design</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingName">Full Name *</label>
+                            <input type="text" id="bookingName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingPhone">Phone Number *</label>
+                            <input type="tel" id="bookingPhone" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingLocation">Location *</label>
+                            <input type="text" id="bookingLocation" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventType">Event Type *</label>
+                            <select id="eventType" required>
+                                <option value="">Select Event Type</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="Festival">Festival</option>
+                                <option value="Housewarming">Housewarming</option>
+                                <option value="Birthday">Birthday</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingDate">Event Date *</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingMessage">Message (Optional)</label>
+                        <textarea id="bookingMessage" rows="4" placeholder="Any special requirements or preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Book Now</button>
+                    <div id="bookingMessage" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Join as Artist Form (Hidden Initially) -->
+    <section class="artist-form-section" id="artistFormSection" style="display: none;">
+        <div class="container">
+            <button class="btn-back" id="backToHomeBtn">← Back to Home</button>
+            <h2>Join as an Artist</h2>
+            <p class="section-subtitle">Turn your Kolam skills into sustainable income</p>
+            
+            <form class="artist-form" id="artistForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="artistName">Full Name *</label>
+                        <input type="text" id="artistName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="artistPhone">Phone Number *</label>
+                        <input type="tel" id="artistPhone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="artistLocation">Location (Area) *</label>
+                        <input type="text" id="artistLocation" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="artistAge">Age Group *</label>
+                        <select id="artistAge" required>
+                            <option value="">Select Age Group</option>
+                            <option value="18-30">18-30</option>
+                            <option value="30-40">30-40</option>
+                            <option value="40+">40+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Types of Kolam You Create *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="kolam-type" value="Simple" required>
+                            Simple
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="kolam-type" value="Festival" required>
+                            Festival
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="kolam-type" value="Wedding" required>
+                            Wedding
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="kolam-type" value="3D" required>
+                            3D
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Available Time *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="available-time" value="Morning" required>
+                            Morning
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="available-time" value="Evening" required>
+                            Evening
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="available-time" value="Weekends" required>
+                            Weekends
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="artistPhotos">Upload Kolam Photos (Optional)</label>
+                    <input type="file" id="artistPhotos" multiple accept="image/*">
+                    <div id="photoPreview" class="photo-preview"></div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Join Now</button>
+                <div id="artistMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Wishlist Page (Hidden Initially) -->
+    <section class="wishlist-section" id="wishlistSection" style="display: none;">
+        <div class="container">
+            <button class="btn-back" id="backToHomeFromWishlist">← Back to Home</button>
+            <h2>My Wishlist</h2>
+            <div class="wishlist-grid" id="wishlistGrid"></div>
+            <div id="emptyWishlist" class="empty-state" style="display: none;">
+                <p>No designs saved yet. Start exploring and add your favorites!</p>
+                <button class="btn btn-primary" id="continueShoppingBtn">Continue Shopping</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kolam Connect</h3>
+                    <p>Connecting traditional Kolam artists with customers for sustainable income.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#gallery">Browse Designs</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#for-artists">For Artists</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 kolamconnect00@gmail.com</p>
+                    <p>📱 8760685886</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kolam Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
